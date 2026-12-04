@@ -1,12 +1,18 @@
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
 const firebaseConfig = {
-  apiKey: "AIzaSyCUT5f-IYbJxY7Hmxz4VAI4pDvoF-7WaKM",
-  authDomain: "update-app-b7418.firebaseapp.com",
-  databaseURL: "https://update-app-b7418-default-rtdb.firebaseio.com",
-  projectId: "update-app-b7418",
-  storageBucket: "update-app-b7418.firebasestorage.app",
-  messagingSenderId: "645859577514",
-  appId: "1:645859577514:web:fdf234ac8d6a745b86cad3",
-  measurementId: "G-ZXYPX4F1DY"
+  apiKey: "AIzaSyCikAWrMtiLw0WAYCH7I4iG6Wv2tMsEt9w",
+  authDomain: "customer-care-841fe.firebaseapp.com",
+  projectId: "customer-care-841fe",
+  storageBucket: "customer-care-841fe.firebasestorage.app",
+  messagingSenderId: "167461661789",
+  appId: "1:167461661789:web:a1141fccdf4650b84eb1b4",
+  measurementId: "G-EQ650CB20M"
 };
-
-firebase.initializeApp(firebaseConfig);
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+const db = getFirestore(app);
+const auth = getAuth(app);
+export { db, auth };
